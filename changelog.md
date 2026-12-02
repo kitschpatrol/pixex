@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [0.2.3] - 2026-12-02
+
+### Documentation
+
+- Update the README’s contributing section to link to the changelog, identify `chagent` as its maintainer, and remove the separate mention of AI-generated pull requests.
+
+### Maintenance
+
+- Raise the runtime logging dependency requirement from `lognow ^0.8.7` to `^0.8.9` and bundle the newer logger in the CLI.
+- Backfill the changelog, automate its updates through `pnpm release` with `chagent ^0.8.0`, and update the GitHub release-notes action to v3.
+- Refresh shared-config, tsdown, Vitest, brewpub and the mdat CLI help plugin, and use shared-config’s defaults for changelog and `chagent` lint exclusions.
+- Upgrade pnpm from 12.16.1 to 12.25.1 and remove the obsolete build approval for `unrs-resolver`.
+- Update the GitHub Actions for pnpm setup, repository metadata synchronization and automated dependency-update pull requests.
+
 ## [0.2.2] - 2026-11-02
 
 ### Maintenance
@@ -91,3 +107,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [0.2.0]: https://github.com/kitschpatrol/pixex/compare/v0.1.1...v0.2.0
 [0.2.1]: https://github.com/kitschpatrol/pixex/compare/v0.2.0...v0.2.1
 [0.2.2]: https://github.com/kitschpatrol/pixex/compare/v0.2.1...v0.2.2
+[0.2.3]: https://github.com/kitschpatrol/pixex/compare/v0.2.2...v0.2.3
