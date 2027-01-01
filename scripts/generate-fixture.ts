@@ -14,8 +14,8 @@
  * - 'Title Text' — a text layer reading 'Pixex'
  * - 'Hexagon' — a 6-sided polygon shape layer at 50% opacity
  * - 'Hidden Rectangle' — an invisible rounded rectangle shape layer
- * - 'Shape Group' — a group layer containing 'Grouped Shape A' and 'Grouped Shape
- *   B' rounded rectangle shape layers
+ * - 'Shape Group' — a group layer containing 'Grouped Shape A' and 'Grouped
+ *   Shape B' rounded rectangle shape layers
  */
 
 import { execFile } from 'node:child_process'
