@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [0.2.4] - 2027-01-01
+
+### Fixed
+
+- Update `lognow` to `^0.9.1` so piped and redirected CLI and library logs omit ANSI color codes and automatic line wrapping by default.
+
+### Documentation
+
+- Update the README’s contributing section to identify `brewpub` as the tool used to publish the Homebrew formula.
+
+### Maintenance
+
+- Raise the runtime `yargs` requirement from `^18.2.0` to `^18.2.1` and bundle the updated parser in the CLI.
+- Refresh shared-config, `chagent`, tsdown, brewpub and the mdat CLI help plugin, and approve tsdown’s skill in pnpm.
+- Upgrade pnpm from 12.25.1 to 12.31.0 and migrate the ESLint 10 exception for `eslint-plugin-jsx-a11y` from the deprecated `peerDependencyRules` setting to a `:peer` override.
+- Update the GitHub Actions for Node.js setup, release notes, release publishing, repository metadata synchronization and automated dependency-update pull requests.
+- Use `git merge-base --is-ancestor` to verify that release tags point to commits on the default branch.
+- Extend the MIT license copyright notice through 2027.
+
 ## [0.2.3] - 2026-12-02
 
 ### Documentation
@@ -108,3 +127,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [0.2.1]: https://github.com/kitschpatrol/pixex/compare/v0.2.0...v0.2.1
 [0.2.2]: https://github.com/kitschpatrol/pixex/compare/v0.2.1...v0.2.2
 [0.2.3]: https://github.com/kitschpatrol/pixex/compare/v0.2.2...v0.2.3
+[0.2.4]: https://github.com/kitschpatrol/pixex/compare/v0.2.3...v0.2.4
